@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>لوحة المهام — Ahmed's HQ</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Login Page -->
+<section id="login-page" class="center-card">
+  <div class="brand">
+    <div class="logo-glow">✨</div>
+    <h1>لوحة المهام والأخبار</h1>
+    <p class="muted">اختر حساب لتبدأ — تجربة فاخرة</p>
+  </div>
+
+  <div class="login-controls">
+    <label for="user-select">اختر الحساب</label>
+    <select id="user-select" aria-label="اختر الحساب">
+      <option value="ahmed">أحمد (المدير)</option>
+      <option value="joud">جود</option>
+      <option value="malak">ملاك</option>
+    </select>
+
+    <div class="row">
+      <button id="login-btn" class="btn primary"><i class="fa-solid fa-right-to-bracket"></i> دخول</button>
+      <button id="demo-reset" class="btn ghost"><i class="fa-solid fa-rotate"></i> إعادة ضبط</button>
+    </div>
+    <small class="muted">البيانات تحفظ محليًا على جهازك (localStorage)</small>
+  </div>
+</section>
+
+<!-- Dashboard -->
+<div id="dashboard" class="hidden">
+  <header class="topbar">
+    <div class="left">
+      <button id="menu-toggle" class="icon-btn"><i class="fa-solid fa-bars"></i></button>
+      <div class="search-box hidden-sm">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="quickSearch" placeholder="ابحث عن مهمة أو خبر..." />
+      </div>
+    </div>
+
+    <div class="right user-area">
+      <div class="points-bubble">
+        <i class="fa-solid fa-star"></i> <span id="globalPoints">0</span>
+      </div>
+      <div class="user-mini">
+        <img id="avatar" src="" alt="avatar">
+        <div>
+          <div id="welcome"></div>
+          <small id="role" class="muted"></small>
+        </div>
+      </div>
+      <button id="logout-btn" class="btn danger"><i class="fa-solid fa-right-from-bracket"></i></button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-top">
+        <div class="profile-big">
+          <img id="avatarBig" src="" alt="avatar">
+          <div>
+            <h3 id="nameBig"></h3>
+            <small id="roleBig" class="muted"></small>
+          </div>
+        </div>
+      </div>
+      <nav class="nav"></nav>
+      <div class="sidebar-footer muted small">
+        نسخة تجريبية — محفوظة محليًا
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <main id="content" class="content"></main>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
